@@ -11,6 +11,8 @@
     "prepare": "husky",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
+    "test": "vitest",
+    "test:run": "vitest run",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio"
@@ -31,13 +33,20 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^8.0.0",
+    "@nuxt/test-utils": "^4.0.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/user-event": "^14.6.1",
+    "@testing-library/vue": "^8.1.0",
     "@types/node": "^25.5.2",
+    "@vue/test-utils": "^2.4.6",
     "drizzle-kit": "^0.31.10",
     "eslint": "^10.2.0",
     "eslint-plugin-format": "^2.0.1",
+    "happy-dom": "^20.8.9",
     "husky": "^9.1.7",
     "lint-staged": "^16.4.0",
-    "tsx": "^4.21.0"
+    "tsx": "^4.21.0",
+    "vitest": "^4.1.4"
   },
   "lint-staged": {
     "*.{json,js,mjs,cjs,ts,tsx,vue}": "pnpm lint"
