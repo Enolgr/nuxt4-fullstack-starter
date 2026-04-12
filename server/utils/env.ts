@@ -4,6 +4,7 @@ import tryParseEnv from "./tryParseEnv";
 
 const EnvSchema = z.object({
   NODE_ENV: z.string(),
+  DATABASE_URL: z.string().url(),
 });
 
 export type EnvSchema = z.infer<typeof EnvSchema>;
