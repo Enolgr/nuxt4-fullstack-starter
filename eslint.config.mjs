@@ -38,7 +38,7 @@ export default withNuxt(antfu({
         camelCase: true,
         pascalCase: true,
       },
-      ignore: ["README.md"],
+      ignore: ["README.md", "skills-lock.json"],
     }],
   },
 }),
