@@ -53,7 +53,7 @@ cp .env.example .env
 Generate the Better Auth tables, then create and apply Drizzle migrations:
 
 ```bash
-npx auth@latest generate   # adds Better Auth tables to server/db/schemas/
+pnpm auth:generate         # adds Better Auth tables to server/db/schemas/
 pnpm db:generate           # generate Drizzle migration files
 pnpm db:migrate            # apply migrations to the database
 ```
@@ -77,6 +77,7 @@ The app will be available at `http://localhost:3000`.
 | `pnpm lint:fix` | Run ESLint and auto-fix |
 | `pnpm test` | Run tests in watch mode |
 | `pnpm test:run` | Run tests once (CI) |
+| `pnpm auth:generate` | Generate Better Auth tables into `server/db/schemas/` |
 | `pnpm db:generate` | Generate migrations from schema changes |
 | `pnpm db:migrate` | Apply pending migrations |
 | `pnpm db:studio` | Open Drizzle Studio (database GUI) |
