@@ -1,3 +1,5 @@
 <template>
-  <UApp />
+  <UApp>
+    <NuxtPage />
+  </UApp>
 </template>

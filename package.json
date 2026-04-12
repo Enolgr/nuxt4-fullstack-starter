@@ -10,12 +10,18 @@
     "postinstall": "nuxt prepare",
     "prepare": "husky",
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "lint:fix": "eslint . --fix",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
     "@nuxt/eslint": "1.15.2",
     "@nuxt/ui": "^4.6.1",
+    "dotenv": "^17.4.1",
+    "drizzle-orm": "^0.45.2",
     "nuxt": "^4.4.2",
+    "postgres": "^3.4.9",
     "tailwindcss": "^4.2.2",
     "vue": "^3.5.31",
     "vue-router": "^5.0.4",
@@ -24,10 +30,12 @@
   "devDependencies": {
     "@antfu/eslint-config": "^8.0.0",
     "@types/node": "^25.5.2",
+    "drizzle-kit": "^0.31.10",
     "eslint": "^10.2.0",
     "eslint-plugin-format": "^2.0.1",
     "husky": "^9.1.7",
-    "lint-staged": "^16.4.0"
+    "lint-staged": "^16.4.0",
+    "tsx": "^4.21.0"
   },
   "lint-staged": {
     "*.{json,js,mjs,cjs,ts,tsx,vue}": "pnpm lint"
